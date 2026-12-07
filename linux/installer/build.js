@@ -124,7 +124,7 @@ async function main() {
   });
   fs.writeFileSync(path.join(STAGE, 'package.json'), JSON.stringify({
     name: 'novadesk', productName: pkg.productName, version: pkg.version, description: pkg.description,
-    license: pkg.license, author: { name: 'Hassan', email: 'hassan5542@users.noreply.github.com' },
+    license: pkg.license, author: { name: 'Hassan Razzaq', email: 'hassan5542@users.noreply.github.com' },
     homepage: 'https://github.com/hassan5542/NovaDesk', main: 'linux/main.js', dependencies: pkg.dependencies,
   }, null, 2));
 
@@ -145,7 +145,7 @@ async function main() {
         executableName: 'novadesk',
         category: 'Utility',
         synopsis: 'Share mouse, keyboard, clipboard, files and screens with your other computer',
-        maintainer: 'Hassan',
+        maintainer: 'Hassan Razzaq',
         desktop: { entry: { Name: 'NovaDesk', StartupWMClass: 'NovaDesk', Keywords: 'KVM;mouse;keyboard;clipboard;screen;share;' } },
         artifactName: (FULL_KVM ? 'NovaDesk-FullKVM-' : 'NovaDesk-') + '${version}-${arch}.${ext}',
       },

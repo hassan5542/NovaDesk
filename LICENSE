@@ -672,3 +672,9 @@ may consider it more useful to permit linking proprietary applications with
 the library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.  But first, please read
 <https://www.gnu.org/licenses/why-not-lgpl.html>.
+
+---
+NovaDesk legal note: NovaDesk is a modified version of TwinDesk, Copyright
+(C) 2026 Inuka Asith, distributed under the terms of this License (GNU
+General Public License v3.0). The original TwinDesk source is available at
+https://github.com/InukaAsith/TwinDesk.

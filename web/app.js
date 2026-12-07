@@ -2207,7 +2207,7 @@
         el('p', { class: 'about-by', text: tr('by Inuka Asith') }),
       ]),
       card(tr('Made by'), [
-        row('Hassan', tr('NovaDesk — a fork of TwinDesk by Inuka Asith'), [chev()], go('https://github.com/hassan5542/NovaDesk')),
+        row('Hassan Razzaq', tr('Designed and built NovaDesk · github.com/hassan5542/NovaDesk'), [chev()], go('https://github.com/hassan5542/NovaDesk')),
         row(tr('Source code'), 'github.com/hassan5542/NovaDesk', [chev()], go('https://github.com/hassan5542/NovaDesk')),
         row(tr('All releases'), tr('Downloads for macOS, Windows, Linux, Android and iPhone'), [chev()], go('https://github.com/hassan5542/NovaDesk/releases')),
         row(tr('Report a problem'), tr('Issues on GitHub'), [chev()], go('https://github.com/hassan5542/NovaDesk/issues')),

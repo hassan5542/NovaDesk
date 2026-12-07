@@ -4,7 +4,7 @@
 
 <h1 align="center"><a href="https://github.com/hassan5542/NovaDesk">NovaDesk</a></h1>
 
-<p align="center"><sub>NovaDesk is a fork of <a href="https://github.com/InukaAsith/TwinDesk">TwinDesk</a> by Inuka Asith, rebranded by Hassan. Original code © 2026 Inuka Asith, GPL-3.0 — see LICENSE.</sub></p>
+<p align="center"><sub>Maintained by Hassan Razzaq · Free and open source, GPL-3.0 — see LICENSE.</sub></p>
 
 <p align="center">
   <b>Your Mac, PC, Linux box, Android phone and iPhone, working as one desk.</b><br>

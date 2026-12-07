@@ -2338,7 +2338,7 @@ private fun AboutPage(core: Core, v: Int) {
         SwitchRow(tr("Install automatically"), tr("Downloads a new version and installs it when no computer is connected. Settings and permissions stay"), u.install) { u.install = it }
     }
     MacCard(tr("Made by")) {
-        MacRow("Hassan", "github.com/hassan5542/NovaDesk", first = true) { Secondary(tr("Portfolio")) { open("https://github.com/hassan5542/NovaDesk") } }
+        MacRow("Hassan Razzaq", "github.com/hassan5542/NovaDesk", first = true) { Secondary(tr("Portfolio")) { open("https://github.com/hassan5542/NovaDesk") } }
         MacRow(tr("Source code"), "github.com/hassan5542/NovaDesk") { Secondary("GitHub") { open("https://github.com/hassan5542/NovaDesk") } }
         MacRow(tr("Releases"), tr("New versions for every platform")) { Secondary(tr("Open")) { open("https://github.com/hassan5542/NovaDesk/releases") } }
     }

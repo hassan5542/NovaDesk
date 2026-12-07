@@ -767,7 +767,7 @@ struct AboutView: View {
             Columns {
                 hero
                 DenseCard(title: tr("Made by")) {
-                    DenseRow(symbol: "person.crop.circle", title: "Hassan", hint: tr("NovaDesk — a fork of TwinDesk by Inuka Asith"), divider: false) {
+                    DenseRow(symbol: "person.crop.circle", title: "Hassan Razzaq", hint: tr("Designed and built NovaDesk · github.com/hassan5542/NovaDesk"), divider: false) {
                         Button(tr("Portfolio")) { openURL(Self.portfolio) }.secondaryButton()
                     }
                     DenseRow(symbol: "chevron.left.forwardslash.chevron.right", title: tr("Source code"), hint: "github.com/hassan5542/NovaDesk") {

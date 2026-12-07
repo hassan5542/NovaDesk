@@ -66,7 +66,7 @@ UI.tab({
         instRow,
       ], { cls: 'keep-on' }),
       UI.card(t('Made by'), [
-        UI.row('Hassan', 'github.com/hassan5542/NovaDesk', [link(t('Portfolio'), 'portfolio')]),
+        UI.row('Hassan Razzaq', 'github.com/hassan5542/NovaDesk', [link(t('Portfolio'), 'portfolio')]),
         UI.row(t('Source code'), 'github.com/hassan5542/NovaDesk', [link('GitHub', 'github')]),
         UI.row(t('All releases'), t('Downloads for macOS, Windows and Linux'), [link(t('Releases'), 'releases')]),
         UI.row(t('Log files'), t('What NovaDesk did and any crash, to attach to a bug report'), [link(t('Open log folder'), 'logs')]),

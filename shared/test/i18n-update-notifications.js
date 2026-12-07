@@ -42,7 +42,7 @@ async function run() {
     assert.equal(owner.status.promptUpdate, true);
     assert.equal(owner.status.latest, latest);
     assert.equal(owner.status.releaseNotes, notes, 'remote release notes are never translated');
-    assert.match(requests[0].url, /^https:\/\/api\.github\.com\/repos\/hassan5542/NovaDesk\/releases\/latest\?_=/);
+    assert.match(requests[0].url, /^https:\/\/api\.github\.com\/repos\/hassan5542\/NovaDesk\/releases\/latest\?_=/);
     assert.equal(requests[0].options.headers['User-Agent'], `NovaDesk/${current}`);
     assert.equal(requests[0].options.cache, 'no-store');
     await owner.check(manual);

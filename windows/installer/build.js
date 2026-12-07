@@ -36,7 +36,7 @@ if (PORTABLE && (FULL_KVM || STORE)) throw new Error('NovaDesk Portable is the n
 const ARGS = process.argv.slice(2).filter((a) => a !== 'store' && a !== 'portable');
 const ARCHS = ARGS.length ? ARGS : ['x64'];
 // Partner Center › NovaDesk › Product identity.
-const STORE_ID = { identityName: 'Hassan5542.NovaDesk', publisher: 'CN=TODO-Replace-With-Your-Certificate-Subject', publisherDisplayName: 'Hassan' }; // TODO: Store publishing needs Hassan's own Partner Center account + certificate
+const STORE_ID = { identityName: 'Hassan5542.NovaDesk', publisher: 'CN=TODO-Replace-With-Your-Certificate-Subject', publisherDisplayName: 'Hassan Razzaq' }; // TODO: Store publishing needs Hassan's own Partner Center account + certificate
 for (const a of ARCHS) if (a !== 'x64' && a !== 'arm64') throw new Error('Unknown architecture ' + a + ' (x64 or arm64)');
 
 function copy(from, to, filter = () => true) {
@@ -169,7 +169,7 @@ async function main() {
   copyDeps(Object.keys(pkg.dependencies || {}));
   fs.writeFileSync(path.join(STAGE, 'package.json'), JSON.stringify({
     name: pkg.name, productName: pkg.productName, version: pkg.version, description: pkg.description,
-    license: pkg.license, author: 'Hassan', main: 'windows/main.js', dependencies: pkg.dependencies,
+    license: pkg.license, author: 'Hassan Razzaq', main: 'windows/main.js', dependencies: pkg.dependencies,
   }, null, 2));
 
   for (const arch of ARCHS) await (STORE ? packStore(arch) : PORTABLE ? packPortable(arch) : pack(arch));

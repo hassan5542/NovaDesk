@@ -14,7 +14,7 @@
     {
       "name": "NovaDesk",
       "bundleIdentifier": "com.novadesk.ios",
-      "developerName": "Hassan",
+      "developerName": "Hassan Razzaq",
       "subtitle": "Use your iPhone and computers together.",
       "localizedDescription": "NovaDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk.\n\n• See and control the computer's screen, mirrored or as a second display, with touch, a touchpad mode and the Apple Pencil as a pen.\n• Share the iPhone's screen in a window on the computer.\n• Send files both ways, Send to Computer in the share sheet, and the computer's folder in Files.\n• The iPhone's photos on the computer.\n• Clipboard both ways, the computer's notifications, its sound on the iPhone, the iPhone's camera and microphone on the computer.\n• Remote: touchpad and keyboard, gamepad, voice typing. Media controls on the Lock Screen.\n• Pair over Wi-Fi, a USB cable or Bluetooth. Shortcuts and Back Tap actions.\n\nNeeds NovaDesk on the computer: https://github.com/hassan5542/NovaDesk",
       "iconURL": "https://raw.githubusercontent.com/hassan5542/NovaDesk/main/ios/NovaDesk/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
