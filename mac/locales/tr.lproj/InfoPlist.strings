@@ -1,0 +1,10 @@
+/* NovaDesk — Copyright (C) 2026 inukaasith. GPL-3.0, see LICENSE. macOS owns the surrounding permission dialog. */
+"NSLocalNetworkUsageDescription" = "NovaDesk'in yerel ağdaki diğer bilgisayarlarınızı bulması ve onlara bağlanması gerekir.";
+"NSMicrophoneUsageDescription" = "NovaDesk'in Mac ile diğer bilgisayarlar arasında ses aktarması gerekir.";
+"NSAudioCaptureUsageDescription" = "NovaDesk'in bu Mac'in sesini diğer bilgisayarlara aktarması gerekir.";
+"NSCameraUsageDescription" = "Kamera paylaşılırken NovaDesk'in bu Mac'in kamera görüntüsünü diğer bilgisayarlarda göstermesi gerekir.";
+"NSAppleEventsUsageDescription" = "NovaDesk'in dosyaları geçerli klasöre kopyalayıp yapıştırmak için Finder'a bu klasörü sorması gerekir.";
+"NSBluetoothAlwaysUsageDescription" = "Telefonlar veya bilgisayarlar aynı ağda değilken NovaDesk'in onlara Bluetooth ile bağlanması gerekir.";
+"NSLocationUsageDescription" = "macOS Wi-Fi ağlarını yalnızca konum erişimi olan uygulamalara gösterir. Aynı ağda olmayan bir telefon veya bilgisayara dosya aktarmak için NovaDesk'in onun Wi-Fi ağına katılması gerekir.";
+"NSLocationWhenInUseUsageDescription" = "macOS Wi-Fi ağlarını yalnızca konum erişimi olan uygulamalara gösterir. Aynı ağda olmayan bir telefon veya bilgisayara dosya aktarmak için NovaDesk'in onun Wi-Fi ağına katılması gerekir.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "macOS Wi-Fi ağlarını yalnızca konum erişimi olan uygulamalara gösterir. Aynı ağda olmayan bir telefon veya bilgisayara dosya aktarmak için NovaDesk'in onun Wi-Fi ağına katılması gerekir.";

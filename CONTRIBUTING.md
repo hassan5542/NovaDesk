@@ -1,0 +1,24 @@
+# Contributing to NovaDesk
+
+## One maintainer
+
+NovaDesk is maintained by a single person in their spare time. Requests and pull requests are read,
+but there is **no guarantee that a feature will be added or that a pull request will be merged**,
+even after the freeze, and replies can take a while. Opening an issue before starting on a large
+change saves you work that might not be taken.
+
+If you'd like to support the project, see [SPONSOR.md](SPONSOR.md).
+
+## Reporting a bug
+
+Please include your OS and version, the NovaDesk version, which devices were connected and the steps to reproduce. Logs and screenshots help a lot.
+
+To find the logs, choose **Open Log Folder** in NovaDesk's menu bar or tray menu, or **Open log folder** under About. Attach `NovaDesk.log`, and `crash.log` if there is one, from each computer involved.
+
+## Pull requests
+
+During the freeze, only bug fixes and performance fixes will be merged. Keep each PR to one fix and say which issue it fixes.
+
+## Translations
+
+How to fix or add a language: [TRANSLATIONS.md](TRANSLATIONS.md).

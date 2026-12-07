@@ -1,0 +1,26 @@
+{
+  "name": "novadesk-mac",
+  "productName": "NovaDesk",
+  "version": "3.3.3",
+  "description": "NovaDesk \u2014 the Mac side: pairing, secure link, screen sharing and shared mouse/keyboard with a Windows PC.",
+  "license": "GPL-3.0",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build:helper": "../mac-helper/build.sh 2>&1 | tail -30",
+    "probe": "node dev/probe.js",
+    "dist": "./build-app.sh",
+    "dist:x64": "./build-app.sh x64",
+    "dist:arm64": "./build-app.sh arm64",
+    "dmg": "./build-dmg.sh",
+    "dmg:intel": "./build-app.sh x64 && ./build-dmg.sh"
+  },
+  "dependencies": {
+    "ws": "^8.22.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "electron": "^44.10.1"
+  }
+}

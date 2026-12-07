@@ -1,0 +1,10 @@
+/* NovaDesk — Copyright (C) 2026 inukaasith. GPL-3.0, see LICENSE. macOS owns the surrounding permission dialog. */
+"NSLocalNetworkUsageDescription" = "NovaDesk findet deinen PC im lokalen Netzwerk und verbindet sich mit ihm.";
+"NSMicrophoneUsageDescription" = "NovaDesk überträgt Ton zwischen deinem Mac und deinem PC.";
+"NSAudioCaptureUsageDescription" = "NovaDesk überträgt den Ton deines Macs an deinen PC.";
+"NSCameraUsageDescription" = "NovaDesk zeigt die Kamera dieses Macs auf deinem anderen Computer, wenn du sie dort teilst.";
+"NSAppleEventsUsageDescription" = "NovaDesk fragt den Finder, welcher Ordner vorne ist, um Dateien dort zu kopieren und einzufügen.";
+"NSBluetoothAlwaysUsageDescription" = "NovaDesk verbindet sich über Bluetooth mit deinem Smartphone und deinen Computern, wenn sie nicht in deinem Netzwerk sind.";
+"NSLocationUsageDescription" = "macOS zeigt WLAN-Netzwerke nur Apps mit Zugriff auf den Standort. NovaDesk tritt dem WLAN deines Smartphones oder PCs bei, um Dateien zu senden, wenn sie nicht in deinem Netzwerk sind.";
+"NSLocationWhenInUseUsageDescription" = "macOS zeigt WLAN-Netzwerke nur Apps mit Zugriff auf den Standort. NovaDesk tritt dem WLAN deines Smartphones oder PCs bei, um Dateien zu senden, wenn sie nicht in deinem Netzwerk sind.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "macOS zeigt WLAN-Netzwerke nur Apps mit Zugriff auf den Standort. NovaDesk tritt dem WLAN deines Smartphones oder PCs bei, um Dateien zu senden, wenn sie nicht in deinem Netzwerk sind.";

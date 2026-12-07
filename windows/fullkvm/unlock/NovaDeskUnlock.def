@@ -1,0 +1,4 @@
+LIBRARY NovaDeskUnlock
+EXPORTS
+  DllGetClassObject PRIVATE
+  DllCanUnloadNow PRIVATE
